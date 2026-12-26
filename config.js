@@ -3,6 +3,8 @@ window.WAITLIST_CONFIG = {
   // A public HTTPS endpoint that accepts JSON: {name, email, source}.
   // Leave blank to run the template in demo mode (nothing is sent or stored).
   endpoint: "",
+  // Optional: put your logo file in assets/ and set its path here.
+  logoImage: "",
   copy: {
     brand: "quiet light.",
     brandNote: "A study in seeing",

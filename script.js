@@ -5,6 +5,20 @@
     const copy = config.copy[el.dataset.copy];
     if (typeof copy === "string") el.textContent = copy;
   });
+  const logo = document.querySelector("[data-logo-image]");
+  const wordmark = document.querySelector("[data-wordmark]");
+  if (logo && wordmark && config.logoImage) {
+    logo.alt = config.copy.brand || "Course logo";
+    logo.addEventListener("load", () => {
+      logo.hidden = false;
+      wordmark.hidden = true;
+    }, { once: true });
+    logo.addEventListener("error", () => {
+      logo.hidden = true;
+      wordmark.hidden = false;
+    }, { once: true });
+    logo.src = config.logoImage;
+  }
   const el = (tag, cls, txt) => {
     const node = document.createElement(tag);
     if (cls) node.className = cls;

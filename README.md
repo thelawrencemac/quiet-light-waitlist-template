@@ -20,7 +20,7 @@ Visit http://localhost:8080. No package installation or build step.
 
 ## Customize
 
-- **config.js:** Change brand, text, lesson cards, testimonials, and form destination. Example testimonials are placeholders; replace them with real, approved feedback before publishing.
+- **config.js:** Change brand, text, lesson cards, testimonials, and form destination. Set `logoImage` to a path in `assets/` to replace the centered wordmark with your own logo. Example testimonials are placeholders; replace them with real, approved feedback before publishing.
 - **styles.css:** Customize the theme with CSS variables at the top (`--paper`, `--olive-light`, `--olive-dark`, etc.).
 - **index.html:** Update the metadata, banner caption, and section markup.
 - **assets/:** Replace the generated photographs and bundled fonts. Each lesson has a separate, replaceable image.
